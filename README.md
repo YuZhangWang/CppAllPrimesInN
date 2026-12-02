@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/15AllPrimesInN` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppAllPrimesInN`](https://github.com/YuZhangWang/CppAllPrimesInN) |
-| 配套博客 | [All Primes In N](https://yuzhang.wang/project-cpp-all-primes-in-n/) |
+| 配套博客 | [All Primes In N](https://yuzhang.wang/173-cpp-all-primes-in-n/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[All Primes In N](https://yuzhang.wang/project-cpp-all-primes-in-n/)
+- 博客文章：[All Primes In N](https://yuzhang.wang/173-cpp-all-primes-in-n/)
 - GitHub 仓库：[CppAllPrimesInN](https://github.com/YuZhangWang/CppAllPrimesInN)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
